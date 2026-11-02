@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="icons/girouette.gif" alt="girouette" />
+  <img src="icons/girouetteV2.gif" alt="girouette" />
 </div>
 
 ###
