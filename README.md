@@ -4,10 +4,10 @@
 
 ###
 
-<h3 align="left">👨‍💻 À propos</h3>
+<h3 align="left">👨‍💻 About me.</h3>
 
 <p align="left">
-  Autodidacte depuis une dizaine d'années. <b>Je touche à absolument tout, même hors programmation</b>, jusqu'à ce que ça tienne debout.<br><br>
+  Self-taught for about a decade. <b>I touch in absolutely everything even beyond programming</b> until it all holds together.<br><br>
 </p>
 
 ###
@@ -32,7 +32,7 @@
 
 ###
 
-<h3 align="left">⚙️ OS & logiciels</h3>
+<h3 align="left">⚙️ OS & Software</h3>
 
 <div align="center">
   <img src="icons/windows-dark.svg" height="100" width="85" alt="Windows" /><img width="12" /><img src="icons/linux-dark.svg" height="100" width="85" alt="Linux" /><img width="12" /><img src="icons/android-dark.svg" height="100" width="85" alt="Android" /><img width="12" /><img src="icons/apple-dark.svg" height="100" width="85" alt="macOS" /><img width="12" /><img src="icons/gimp-dark.svg" height="100" width="85" alt="GIMP" /><img width="12" /><img src="icons/steam-dark.svg" height="100" width="85" alt="Steam" /><img width="12" /><img src="icons/sublime-dark.svg" height="100" width="85" alt="Sublime Text" /><img width="12" /><img src="icons/notion-dark.svg" height="100" width="85" alt="Notion" />
